@@ -631,56 +631,80 @@ const CURRICULUM = {
       "unit": 7,
       "title": "Law of Sines derivation",
       "prerequisite": "6.9",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "The Law of Sines follows by expressing a triangle's altitude in two ways: h=b sin A=a sin B. Dividing gives a/sin A=b/sin B; repeating with another altitude includes c/sin C. Lowercase sides are opposite corresponding uppercase angles.",
+      "example": "If A=30°, B=45° and a=10, then b=10sin45°/sin30°=10√2≈14.1.",
+      "hint": "Match each angle to its opposite side, not an adjacent side."
     },
     {
       "id": "7.2",
       "unit": 7,
       "title": "Solve ASA and AAS",
       "prerequisite": "7.1",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "ASA gives two angles and the included side; AAS gives two angles and a nonincluded side. Find the third angle by subtracting the known angles from 180°, then use the Law of Sines with a known opposite pair.",
+      "example": "A=40°, B=60°, a=12 gives C=80° and b=12sin60°/sin40°≈16.2.",
+      "hint": "A triangle's angles must sum to 180° and all must be positive."
     },
     {
       "id": "7.3",
       "unit": 7,
       "title": "SSA ambiguity",
       "prerequisite": "7.2",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "SSA may give zero, one or two triangles. Given A,a,b, calculate u=b sin A/a. If u>1 there is no solution. Otherwise test B=arcsin u and B=180°−arcsin u, keeping distinct candidates with A+B<180°. A right-angle candidate is counted once.",
+      "example": "A=30°, a=8, b=12 gives sin B=0.75; B≈48.6° or 131.4°. Both leave a positive third angle.",
+      "hint": "The principal arcsine alone may miss a valid obtuse angle."
     },
     {
       "id": "7.4",
       "unit": 7,
       "title": "Law of Cosines derivation",
       "prerequisite": "7.3",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "The Law of Cosines extends Pythagoras: c²=a²+b²−2ab cos C. Place one side along the x-axis and the other at angle C; the distance formula yields the identity. For C=90°, the cosine term vanishes.",
+      "example": "a=7,b=9,C=60° gives c²=49+81−63=67, so c≈8.2.",
+      "hint": "Use the included angle between the two known sides."
     },
     {
       "id": "7.5",
       "unit": 7,
       "title": "Solve SAS and SSS",
       "prerequisite": "7.4",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "For SAS, use the Law of Cosines to calculate the opposite side. For SSS, rearrange to cos C=(a²+b²−c²)/(2ab), then take arccos. Check the triangle inequality before solving.",
+      "example": "Sides 5,7,8 give cos C=(25+49−64)/70=1/7, so C≈81.8° opposite side 8.",
+      "hint": "Round only the final result; arccos returns an angle in [0°,180°]."
     },
     {
       "id": "7.6",
       "unit": 7,
       "title": "Area using sine",
       "prerequisite": "7.5",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "A triangle has area K=½ab sin C, where C is the included angle. This is base times perpendicular height divided by two, with height b sin C. Obtuse included angles are valid.",
+      "example": "Sides 8 and 10 with included angle 120° give K=40sin120°=20√3≈34.6.",
+      "hint": "The angle must be between the two sides; area is always positive for a nondegenerate triangle."
     },
     {
       "id": "7.7",
       "unit": 7,
       "title": "Triangulation mission",
       "prerequisite": "7.6",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "Triangulation uses a known baseline and measured interior angles to locate an inaccessible point. Find the third angle, use the Law of Sines for distances, and check geometry. Nearly collinear observations can amplify measurement error.",
+      "example": "A 100 m baseline with endpoint angles 45° and 60° gives third angle 75°; distance from the first endpoint is 100sin60°/sin75°≈89.7 m.",
+      "hint": "Angles must be interior angles measured relative to the baseline, not unconverted compass bearings."
     },
     {
       "id": "7.8",
       "unit": 7,
       "title": "Unit assessment",
       "prerequisite": "7.7",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "Choose the method from the known information: ASA/AAS uses sines; SAS/SSS uses cosines; SSA requires ambiguity checks. For area with two sides and included angle, use ½ab sin C. Verify units, angle sum and plausible side ordering.",
+      "example": "With two sides and their included 100° angle, use cosines to find the third side, then solve remaining angles.",
+      "hint": "Do not use right-triangle ratios directly on arbitrary triangles."
     },
     {
       "id": "8.1",

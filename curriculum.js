@@ -441,133 +441,190 @@ const CURRICULUM = {
       "unit": 5,
       "title": "Circle-to-graph connection",
       "prerequisite": "4.9",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "A rotating point on the unit circle has coordinates (cos θ,sin θ). Plotting either coordinate against the accumulated angle creates a periodic function. The graph's horizontal axis is angle, not the x-coordinate of the rotating point.",
+      "example": "At θ=π/2 the circle point is (0,1), so the sine graph passes through (π/2,1).",
+      "hint": "Distinguish the circle's x-coordinate from the graph's angle axis."
     },
     {
       "id": "5.2",
       "unit": 5,
       "title": "Sine graph",
       "prerequisite": "5.1",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "The sine function has domain all real numbers, range [−1,1], period 2π and zeros at integer multiples of π. It begins at zero and increases for small positive angles.",
+      "example": "Over one cycle at 0,π/2,π,3π/2,2π, sine values are 0,1,0,−1,0.",
+      "hint": "A sine graph continues indefinitely in both directions."
     },
     {
       "id": "5.3",
       "unit": 5,
       "title": "Cosine graph",
       "prerequisite": "5.2",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "Cosine has domain all real numbers, range [−1,1] and period 2π. Its graph starts at 1, descends to −1 at π, and returns to 1 at 2π. Cosine equals sine shifted left by π/2.",
+      "example": "cos(0)=1, cos(π/2)=0, cos(π)=−1.",
+      "hint": "Do not confuse the horizontal coordinate with sine."
     },
     {
       "id": "5.4",
       "unit": 5,
       "title": "Tangent graph",
       "prerequisite": "5.3",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "Tangent is sin x/cos x. It repeats every π and has vertical asymptotes at π/2+kπ, where cosine is zero. Between consecutive asymptotes it increases from negative to positive without bound.",
+      "example": "tan π/4=1; tan 3π/4=−1.",
+      "hint": "Do not connect separate branches across asymptotes."
     },
     {
       "id": "5.5",
       "unit": 5,
       "title": "Secant and cosecant",
       "prerequisite": "5.4",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "Secant and cosecant are reciprocal functions: sec x=1/cos x, csc x=1/sin x. Their ranges are (−∞,−1] and [1,∞); asymptotes occur where the denominator vanishes.",
+      "example": "sec 0=1; csc π/2=1; sec π/2 is undefined.",
+      "hint": "Reciprocal graphs do not pass through zero."
     },
     {
       "id": "5.6",
       "unit": 5,
       "title": "Cotangent",
       "prerequisite": "5.5",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "Cotangent equals cos x/sin x. It has period π, range all reals and asymptotes at kπ. Each branch decreases from positive to negative without bound.",
+      "example": "cot π/4=1, cot π/2=0.",
+      "hint": "cot x can be zero even when tan x is undefined."
     },
     {
       "id": "5.7",
       "unit": 5,
       "title": "Domain and range",
       "prerequisite": "5.6",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "Domain means allowed inputs; range means possible outputs. Sine and cosine accept every real input. Tangent and secant exclude π/2+kπ; cosecant and cotangent exclude kπ. Tangent and cotangent have all-real range.",
+      "example": "For sec x, values strictly between −1 and 1 cannot occur.",
+      "hint": "Domain and range restrictions are different."
     },
     {
       "id": "5.8",
       "unit": 5,
       "title": "Graph features",
       "prerequisite": "5.7",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "Intercepts, extrema, symmetry, periods and asymptotes help identify a graph. Sine is odd, cosine even; tangent is odd. Sine reaches its maximum at π/2+2kπ and minimum at 3π/2+2kπ.",
+      "example": "The first positive zero of cosine is π/2.",
+      "hint": "Read the axis units before interpreting a graph."
     },
     {
       "id": "5.9",
       "unit": 5,
       "title": "Inverse functions and restricted domains",
       "prerequisite": "5.8",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "To define an inverse, restrict sine to [−π/2,π/2], cosine to [0,π] and tangent to (−π/2,π/2). Arcsin and arccos accept [−1,1]; arctan accepts every real.",
+      "example": "arcsin(−1/2)=−π/6, arccos(−1/2)=2π/3.",
+      "hint": "An inverse function returns one principal angle, not all equation solutions."
     },
     {
       "id": "5.10",
       "unit": 5,
       "title": "Unit assessment",
       "prerequisite": "5.9",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "Identify a graph's function family by its key values, period and asymptotes. Use principal-value intervals for inverse functions and check the original domain.",
+      "example": "A graph through (0,0) with period π and asymptotes at ±π/2 is tangent.",
+      "hint": "A vertical asymptote is not an intercept."
     },
     {
       "id": "6.1",
       "unit": 6,
       "title": "Amplitude and midline",
       "prerequisite": "5.10",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "In y=A sin(B(x−C))+D, amplitude is |A| and the midline is y=D. Maximum D+|A| and minimum D−|A|. From extrema, amplitude=(max−min)/2 and midline=(max+min)/2.",
+      "example": "For y=3sin x+5, amplitude 3, midline 5, range [2,8].",
+      "hint": "Amplitude cannot be negative."
     },
     {
       "id": "6.2",
       "unit": 6,
       "title": "Period and frequency",
       "prerequisite": "6.1",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "For sine or cosine with B nonzero, period T=2π/|B|. Frequency f=1/T is cycles per input unit; angular frequency |B|=2πf. Tangent and cotangent use π/|B| instead.",
+      "example": "y=sin(4x) has period π/2 and frequency 2/π.",
+      "hint": "Do not confuse angular frequency with ordinary frequency."
     },
     {
       "id": "6.3",
       "unit": 6,
       "title": "Phase shift",
       "prerequisite": "6.2",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "In y=A sin(B(x−C))+D, C is horizontal shift: positive right, negative left. For y=A sin(Bx−φ)+D, shift is φ/B. Equivalent shifts can differ by a full period.",
+      "example": "sin(2x−π)=sin(2(x−π/2)), shifted right π/2.",
+      "hint": "Factor B before reading a phase shift."
     },
     {
       "id": "6.4",
       "unit": 6,
       "title": "Reflections",
       "prerequisite": "6.3",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "A negative A reflects the oscillation about its midline y=D. Changing the sign of B reverses the input direction, which affects odd and even functions differently. Amplitude remains |A|.",
+      "example": "y=−2cos x+4 starts at 2 and reaches 6 at π.",
+      "hint": "Reflection about the midline is not necessarily reflection about the x-axis."
     },
     {
       "id": "6.5",
       "unit": 6,
       "title": "Combine transformations",
       "prerequisite": "6.4",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "Combine transformations by finding A, period, shift and midline. Use quarter-period key points to sketch a sine or cosine cycle. Evaluate inside parentheses before applying the outer scale and shift.",
+      "example": "y=2sin(π(x−1)/3)+4 has amplitude 2, period 6, right shift 1, midline 4.",
+      "hint": "The coefficient B is not the period."
     },
     {
       "id": "6.6",
       "unit": 6,
       "title": "Read parameters from graphs",
       "prerequisite": "6.5",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "Read extrema to find amplitude and midline, then measure spacing between successive maxima for period. An upward midline crossing gives a convenient phase origin for a positive sine model.",
+      "example": "Max 9, min 1, peaks at t=2 and t=10 imply amplitude 4, midline 5, period 8.",
+      "hint": "Compare equivalent features one full cycle apart."
     },
     {
       "id": "6.7",
       "unit": 6,
       "title": "Fit a periodic model",
       "prerequisite": "6.6",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "Fit a periodic model using observed extremes, period and a known phase landmark. A cosine model is convenient when a maximum occurs at the chosen origin: y=D+A cos(2π(t−tmax)/T).",
+      "example": "A wheel ranges from 2 to 22 m with period 40 s and starts at the top: h=12+10cos(2πt/40).",
+      "hint": "Specify the units and initial phase."
     },
     {
       "id": "6.8",
       "unit": 6,
       "title": "Interpret and critique predictions",
       "prerequisite": "6.7",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "A model approximates a real process. Compare predicted values with observations using residual=observed−predicted. Large residuals or changing cycles may indicate a poor model. Interpolation and extrapolation have different reliability.",
+      "example": "Predicted water level 3.2 m, observed 3.5 m: residual +0.3 m.",
+      "hint": "A periodic model does not guarantee future measurements."
     },
     {
       "id": "6.9",
       "unit": 6,
       "title": "Midterm assessment",
       "prerequisite": "6.8",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "Review graph families, inverse functions and periodic modeling. Use known phase landmarks, extrema and units to select a model; evaluate it and interpret limitations. The cumulative midterm also revisits earlier geometry and unit-circle skills.",
+      "example": "A tide with mean 4, amplitude 2 and period 12 hours peaks at t=0: h=4+2cos(πt/6). At t=6, h=2.",
+      "hint": "A model should be checked against data, not only a single point."
     },
     {
       "id": "7.1",

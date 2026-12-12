@@ -211,49 +211,70 @@ const CURRICULUM = {
       "unit": 2,
       "title": "Elevation and depression",
       "prerequisite": "1.8",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "Elevation is measured upward from a horizontal line of sight; depression is measured downward. Parallel horizontal lines make the depression angle equal to the corresponding elevation angle. Use a right triangle with vertical difference and horizontal distance.",
+      "example": "From a roof 18 m above a level street, a car is seen at 30° depression. tan 30°=18/d, so d=18/tan 30°≈31.2 m.",
+      "hint": "Measure angles from horizontal, not vertical. Both elevation and depression magnitudes are positive."
     },
     {
       "id": "2.2",
       "unit": 2,
       "title": "Instrument height",
       "prerequisite": "2.1",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "A surveying instrument is often above ground. If observer and tower base share the same ground elevation, total tower height equals instrument height plus horizontal distance times tangent of elevation.",
+      "example": "At distance 25 m, elevation 40°, and instrument height 1.5 m: H=1.5+25tan40°≈22.5 m.",
+      "hint": "Do not add instrument height twice; if base elevations differ, account for that separately."
     },
     {
       "id": "2.3",
       "unit": 2,
       "title": "Compass bearings",
       "prerequisite": "2.2",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "A three-digit bearing is measured clockwise from north, with 000° north, 090° east, 180° south and 270° west. For distance L and bearing B, east displacement=L sin B and north displacement=L cos B. Negative values indicate west or south.",
+      "example": "Travel 100 m on bearing 120°. East=100sin120°≈86.6 m; north=100cos120°=-50 m, or 50 m south.",
+      "hint": "Bearing angles are not standard-position angles measured counterclockwise from east."
     },
     {
       "id": "2.4",
       "unit": 2,
       "title": "Slopes and gradients",
       "prerequisite": "2.3",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "Grade is rise divided by horizontal run, often expressed as a percentage. A slope angle θ has grade 100tan θ percent. In reverse, θ=arctan(grade/100). Sloped length is not horizontal run.",
+      "example": "A road rises 6 m over a horizontal 80 m: grade=100×6/80=7.5%; angle=arctan(0.075)≈4.3°.",
+      "hint": "A 10% grade does not mean a 10° angle."
     },
     {
       "id": "2.5",
       "unit": 2,
       "title": "Indirect measurement",
       "prerequisite": "2.4",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "When the distance to a tower cannot be measured directly, use two collinear observation points on the same side. If the nearer point is x from the base, the farther point is x+b. With equal instrument heights, x tan α=(x+b)tan β. Solve x=b tan β/(tan α−tan β).",
+      "example": "Baseline b=20 m, near angle 60°, far angle 30°. x=20tan30°/(tan60°−tan30°)=10 m; height above instruments=10tan60°≈17.3 m.",
+      "hint": "Near angle must exceed far angle; the formula assumes level ground and collinear stations."
     },
     {
       "id": "2.6",
       "unit": 2,
       "title": "Multistep surveying",
       "prerequisite": "2.5",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "For multistep surveys, sketch a diagram, choose a reference elevation and coordinate system, collect necessary measurements, solve intermediate quantities and check against a second observation. Keep full precision until the end.",
+      "example": "A level-ground tower is 30 m away; instrument height 1.5 m, top elevation 40° and balcony elevation 25°. Top-to-balcony gap=30(tan40°−tan25°)≈11.2 m.",
+      "hint": "Subtract the two heights only after putting them on the same datum."
     },
     {
       "id": "2.7",
       "unit": 2,
       "title": "Unit assessment",
       "prerequisite": "2.6",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "Review elevation, depression, instrument height, bearings, grade and indirect measurements. Begin each problem with a diagram, identify the unknown and select a suitable relationship. Use degree mode and verify units.",
+      "example": "A 12% uphill grade corresponds to arctan(0.12)≈6.8°, not 12°.",
+      "hint": "Do not round intermediate results or confuse distances along a slope with horizontal distances."
     },
     {
       "id": "3.1",

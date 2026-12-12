@@ -1,6 +1,6 @@
 (function(root){
 const rad=a=>a*Math.PI/180, round=x=>Math.round(x*10)/10;
-function rng(seed){let s=seed>>>0;return ()=>{s=(Math.imul(1664525,s)+1013904223)>>>0;return s/4294967296}}
+function rng(seed){let s=Math.imul((seed^(seed>>>16))>>>0,0x45d9f3b)>>>0;s=Math.imul((s^(s>>>16))>>>0,0x45d9f3b)>>>0;s=(s^(s>>>16))>>>0;return ()=>{s=(Math.imul(1664525,s)+1013904223)>>>0;return s/4294967296}}
 function problem(id,seed,level=1){const r=rng(seed),n=(a,b)=>a+Math.floor(r()*(b-a+1)),k=n(2,level+5),a=n(2,10),b=n(11,20),ang=n(20,65),triple=[[3,4,5],[5,12,13],[8,15,17]][n(0,2)], [o,d,h]=triple.map(x=>x*k);let p;
 const q=(question,answer,hint,exact=false)=>({question,answer:String(answer),hint,exact});
 switch(id){
@@ -18,7 +18,7 @@ case '1.7':{let s=n(0,1);p=q(s?'A 30-60-90 triangle has short leg '+k+'. Find th
 case '1.8':return problem(['1.2','1.3','1.4','1.5','1.6','1.7'][n(0,5)],seed+123,level);
 default:throw Error('Unknown skill');}return p;}
 function parse(s){s=String(s).trim().toLowerCase().replace(/\s+/g,'').replace(/√\(?(\d+)\)?/g,'sqrt($1)');if(!s)return NaN;if(/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(s))return Number(s);let m=s.match(/^([+-]?\d+)\/([+-]?\d+)$/);if(m)return +m[2]?+m[1]/+m[2]:NaN;m=s.match(/^([+-]?\d*)\*?sqrt\((\d+)\)(?:\/(\d+))?$/);if(m)return (m[1]===''||m[1]==='+'?1:m[1]==='-'?-1:+m[1])*Math.sqrt(+m[2])/(m[3]===undefined?1:+m[3]);return NaN}
-function check(input,p){if(!String(input).trim())return false;const a=parse(input),b=parse(p.answer);if(Number.isFinite(b)){if(!Number.isFinite(a))return false;if(p.exact&&p.answer.includes('sqrt')&&!/sqrt|√/i.test(input))return false;if(p.exact&&p.question.includes('fraction form')&&!String(input).includes('/'))return false;return Math.abs(a-b)<1e-8}return String(input).trim().toLowerCase()===p.answer.toLowerCase()}
+function check(input,p){if(!String(input).trim())return false;const a=parse(input),b=parse(p.answer);if(Number.isFinite(b)){if(!Number.isFinite(a))return false;if(p.exact&&p.answer.includes('sqrt')&&!/sqrt|√/i.test(input))return false;if(p.exact&&(p.question||'').includes('fraction form')&&!String(input).includes('/'))return false;return Math.abs(a-b)<1e-8}return String(input).trim().toLowerCase()===p.answer.toLowerCase()}
 function mission(kind,seed){const r=rng(seed),n=(a,b)=>a+Math.floor(r()*(b-a+1));if(kind==='bridge'){let run=n(12,24),rise=n(8,18);return {run,rise,answer:round(Math.hypot(run,rise)),angle:round(Math.atan2(rise,run)*180/Math.PI)}}if(kind==='survey'){let height=n(15,40),run=n(12,30);return {height,run,angle:Math.atan2(height,run)*180/Math.PI,answer:height}}let run=n(20,35),rise=n(5,15);return {run,rise,answer:round(Math.atan2(rise,run)*180/Math.PI)}}
 const api={problem,check,parse,mission,round};if(typeof module!=='undefined')module.exports=api;else root.TrigEngine=api;
 })(typeof globalThis==='undefined'?this:globalThis);

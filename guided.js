@@ -10,5 +10,12 @@ const GUIDED={
 '1.5':['If adjacent=12 and θ=40°, how do we find the hypotenuse?','Divide 12 by cos 40°.','cos θ=12/h; multiply by h and divide by cos θ.'],
 '1.6':['What operation finds an angle given rise and run?','Inverse tangent.','θ=arctan(rise/run); use degree mode.'],
 '1.7':['What is the long leg when the short leg of a 30–60–90 triangle is 6?','6√3.','The ratio short:long:hypotenuse is 1:√3:2.'],
-'1.8':['Which method works when only two perpendicular legs are known and you need the hypotenuse?','Pythagorean theorem.','If the angle is needed instead, use inverse tangent.']
+'1.8':['Which method works when only two perpendicular legs are known and you need the hypotenuse?','Pythagorean theorem.','If the angle is needed instead, use inverse tangent.'],
+"2.1":["Why can the depression angle equal the elevation angle?","The horizontal lines are parallel.","The line of sight is a transversal, giving equal alternate interior angles."],
+"2.2":["What does d tan θ measure?","Height above the instrument.","Add the instrument elevation relative to the tower base to obtain total height."],
+"2.3":["Which component uses cosine for a north-based bearing?","The north component.","North=L cos B and east=L sin B."],
+"2.4":["What is the grade of a 45° slope?","100%.","tan45°=1, so rise equals horizontal run."],
+"2.5":["Why are the two tangent expressions equal?","Both describe the same height above the instruments.","Equating them eliminates the unknown height and lets us solve the distance."],
+"2.6":["Does instrument height affect the top-to-balcony gap measured from one station?","No.","The common instrument height cancels when subtracting the two elevations."],
+"2.7":["What should you do before choosing a formula?","Identify the known quantities and the unknown in a sketch.","A diagram clarifies the reference angle, direction and appropriate ratio."]
 };

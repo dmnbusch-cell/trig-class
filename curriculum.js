@@ -281,112 +281,160 @@ const CURRICULUM = {
       "unit": 3,
       "title": "Standard position",
       "prerequisite": "2.7",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "Standard position places the vertex at the origin and initial ray on positive x. Positive angles rotate counterclockwise; quadrants are numbered I to IV counterclockwise.",
+      "example": "120° ends in quadrant II.",
+      "hint": "An axis is not part of any quadrant."
     },
     {
       "id": "3.2",
       "unit": 3,
       "title": "Signed rotations",
       "prerequisite": "3.1",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "Signed angles record direction as well as magnitude. Clockwise rotations are negative; counterclockwise rotations are positive. Add signed rotations to find net rotation.",
+      "example": "A clockwise 80° turn followed by counterclockwise 140° gives +60°.",
+      "hint": "Do not add magnitudes when directions differ."
     },
     {
       "id": "3.3",
       "unit": 3,
       "title": "Coterminal angles",
       "prerequisite": "3.2",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "Coterminal angles share a terminal ray and differ by integer multiples of 360° or 2π radians. Reduce degrees to [0,360) by adding or subtracting full turns.",
+      "example": "−150°+360°=210°; 570°−360°=210°.",
+      "hint": "360° reduces to 0°, not 360° in this interval."
     },
     {
       "id": "3.4",
       "unit": 3,
       "title": "Radians as arc ratios",
       "prerequisite": "3.3",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "A radian is defined by arc length divided by radius: θ=s/r. One radian subtends an arc equal to the radius. A full circle has circumference 2πr, so its angle is 2π radians.",
+      "example": "An arc of length 12 cm on radius 4 cm subtends 3 radians.",
+      "hint": "The arc and radius must use the same units."
     },
     {
       "id": "3.5",
       "unit": 3,
       "title": "Degree-radian conversion",
       "prerequisite": "3.4",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "Since 180°=π radians, multiply degrees by π/180 to convert to radians; multiply radians by 180/π to convert to degrees.",
+      "example": "150°=150π/180=5π/6; 3π/4=135°.",
+      "hint": "Keep π in exact answers, rather than rounding it."
     },
     {
       "id": "3.6",
       "unit": 3,
       "title": "Arc length and sector area",
       "prerequisite": "3.5",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "When θ is in radians, arc length s=rθ and sector area A=r²θ/2. Both formulas follow from the fraction θ/(2π) of a full circle.",
+      "example": "Radius 6 and θ=π/3 give arc length 2π and area 6π.",
+      "hint": "Convert degree angles before using these formulas."
     },
     {
       "id": "3.7",
       "unit": 3,
       "title": "Angular and linear speed; assessment",
       "prerequisite": "3.6",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "Angular speed ω is angle per time in radians per second. Linear speed v=rω; points farther from the center move faster for the same angular speed. Convert revolutions to 2π radians.",
+      "example": "A wheel of radius 0.4 m turning at 5 rad/s has rim speed 2 m/s.",
+      "hint": "RPM must be converted to radians per second before calculating m/s."
     },
     {
       "id": "4.1",
       "unit": 4,
       "title": "Coordinates and radius",
       "prerequisite": "3.7",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "The unit circle is centered at the origin with radius 1. Its terminal point for angle θ is (cos θ,sin θ), so x²+y²=1. On radius r, coordinates scale by r.",
+      "example": "At 0° the point is (1,0); at 90° it is (0,1).",
+      "hint": "Cosine is x, sine is y."
     },
     {
       "id": "4.2",
       "unit": 4,
       "title": "Quadrant signs",
       "prerequisite": "4.1",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "Signs follow coordinates: sine is positive above the x-axis, cosine positive right of the y-axis, tangent positive when sine and cosine share a sign.",
+      "example": "In quadrant II, sine is positive and cosine and tangent negative.",
+      "hint": "Axis values may be zero or undefined; they are not quadrant signs."
     },
     {
       "id": "4.3",
       "unit": 4,
       "title": "Reference angles",
       "prerequisite": "4.2",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "A reference angle is the acute angle between the terminal ray and the x-axis. For non-axis angles reduced to [0,360), use θ, 180−θ, θ−180, or 360−θ in quadrants I–IV.",
+      "example": "225° has reference angle 45°.",
+      "hint": "Reference angles are positive and acute; axis angles are treated separately here."
     },
     {
       "id": "4.4",
       "unit": 4,
       "title": "Exact values in quadrant I",
       "prerequisite": "4.3",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "The 30–60–90 and 45–45–90 triangles give exact unit-circle coordinates. At 30°, cosine=√3/2 and sine=1/2; at 45° both are √2/2; at 60° cosine=1/2 and sine=√3/2.",
+      "example": "sin 60°=√3/2, from the long leg divided by hypotenuse.",
+      "hint": "Do not interchange 30° and 60° values."
     },
     {
       "id": "4.5",
       "unit": 4,
       "title": "Exact values across quadrants",
       "prerequisite": "4.4",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "Use the reference angle for magnitude and the quadrant for sign. Axis angles can be read directly from coordinates.",
+      "example": "cos 150°=−√3/2; sin 150°=1/2.",
+      "hint": "A positive reference angle does not guarantee a positive function value."
     },
     {
       "id": "4.6",
       "unit": 4,
       "title": "Tangent and undefined values",
       "prerequisite": "4.5",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "Tangent equals sin θ/cos θ wherever cosine is nonzero. At 90° and 270° modulo 360°, tangent is undefined; at 0° and 180° it is zero.",
+      "example": "tan 135°=(√2/2)/(−√2/2)=−1.",
+      "hint": "Undefined is not zero or infinity."
     },
     {
       "id": "4.7",
       "unit": 4,
       "title": "Reciprocal functions",
       "prerequisite": "4.6",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "Secant=1/cosine, cosecant=1/sine, cotangent=cosine/sine. A reciprocal is undefined when its denominator is zero. Reciprocal functions differ from inverse trig functions.",
+      "example": "sec 60°=2; cot 45°=1.",
+      "hint": "Do not confuse sec θ with arccos θ."
     },
     {
       "id": "4.8",
       "unit": 4,
       "title": "Symmetry and periodicity",
       "prerequisite": "4.7",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "Sine and tangent are odd; cosine is even. Sine and cosine repeat every 360° (2π), tangent every 180° (π), on their domains.",
+      "example": "sin(−30°)=−1/2; cos(−30°)=√3/2; tan 225°=tan 45°.",
+      "hint": "Tangent's period is π, not 2π as its smallest positive period."
     },
     {
       "id": "4.9",
       "unit": 4,
       "title": "Unit assessment",
       "prerequisite": "4.8",
-      "status": "planned"
+      "status": "prototype",
+      "instruction": "Use rotation, reference angle, quadrant signs and exact values together. For reciprocal and quotient functions, first check the denominator.",
+      "example": "At 300°, reference angle 60° gives cos=1/2, sin=−√3/2, tan=−√3.",
+      "hint": "Check the domain before taking a reciprocal."
     },
     {
       "id": "5.1",

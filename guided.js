@@ -52,5 +52,13 @@ const GUIDED={
 "6.6":["How do you estimate period from consecutive peaks?","Subtract their horizontal coordinates.","Both peaks occur at the same phase."],
 "6.7":["What is the modeled height after half a revolution?","2 m in the example.","Cosine of π is −1."],
 "6.8":["What does a negative residual mean?","The model overpredicted.","Observed minus predicted is negative."],
-"6.9":["How can you check a fitted model?","Compare predictions with measured values.","Inspect residuals across multiple phases."]
+"6.9":["How can you check a fitted model?","Compare predictions with measured values.","Inspect residuals across multiple phases."],
+"7.1":["Why do the two altitude expressions agree?","They measure the same perpendicular height.","Equating them and rearranging gives the sine ratio."],
+"7.2":["What is C if A=40° and B=60°?","80°.","Subtract both known angles from 180°."],
+"7.3":["Why check the supplementary angle?","Both angles have the same sine.","Reject any candidate that makes the angle sum at least 180°."],
+"7.4":["What happens when C=90°?","The cosine term is zero.","The formula becomes the Pythagorean theorem."],
+"7.5":["Which method finds an angle from three sides?","Law of Cosines.","Rearrange to isolate cosine, then use inverse cosine."],
+"7.6":["Why does 120° work?","Its sine gives the perpendicular height factor.","Sine is positive between 0° and 180°."],
+"7.7":["Why measure from two stations?","Two sight lines constrain the location.","A single bearing specifies a ray rather than a unique point."],
+"7.8":["What should you identify before selecting a formula?","The known sides and their relationship to known angles.","An opposite pair suggests sines; two sides with included angle suggest cosines."]
 };

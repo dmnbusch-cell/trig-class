@@ -17,5 +17,21 @@ const GUIDED={
 "2.4":["What is the grade of a 45° slope?","100%.","tan45°=1, so rise equals horizontal run."],
 "2.5":["Why are the two tangent expressions equal?","Both describe the same height above the instruments.","Equating them eliminates the unknown height and lets us solve the distance."],
 "2.6":["Does instrument height affect the top-to-balcony gap measured from one station?","No.","The common instrument height cancels when subtracting the two elevations."],
-"2.7":["What should you do before choosing a formula?","Identify the known quantities and the unknown in a sketch.","A diagram clarifies the reference angle, direction and appropriate ratio."]
+"2.7":["What should you do before choosing a formula?","Identify the known quantities and the unknown in a sketch.","A diagram clarifies the reference angle, direction and appropriate ratio."],
+"3.1":["Where does 270° end?","Negative y-axis.","Start at positive x and rotate three quarter turns."],
+"3.2":["What is a clockwise quarter turn?","−90°.","A full revolution is 360°."],
+"3.3":["Are 45° and 405° coterminal?","Yes.","Their difference is 360°."],
+"3.4":["If arc length equals radius, what is θ?","1 radian.","The ratio s/r equals one."],
+"3.5":["Convert 60° to radians.","π/3.","Multiply 60 by π/180 and simplify."],
+"3.6":["What happens to sector area when radius doubles?","It quadruples.","Area is proportional to r² at fixed angle."],
+"3.7":["Two points on the same rigid wheel have equal angular speeds. Equal linear speeds?","Not generally.","Linear speed is proportional to radius."],
+"4.1":["What is the y-coordinate at 270°?","−1.","The terminal ray points down."],
+"4.2":["Which quadrant has both sine and cosine negative?","III.","Both coordinates are negative."],
+"4.3":["Find the reference angle of 300°.","60°.","Subtract 300° from 360°."],
+"4.4":["What is cos 45°?","√2/2.","Both legs of the unit-hypotenuse triangle are equal."],
+"4.5":["What is sin 210°?","−1/2.","Reference angle 30°, quadrant III."],
+"4.6":["Why is tan 90° undefined?","Its denominator is zero.","cos 90°=0."],
+"4.7":["What is csc 30°?","2.","Take the reciprocal of 1/2."],
+"4.8":["Does cosine change sign when θ becomes −θ?","No.","Reflection across the x-axis preserves x."],
+"4.9":["What is the first step for sin 765°?","Reduce to 45°.","Subtract two full 360° turns."]
 };
